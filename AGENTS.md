@@ -8,7 +8,7 @@ Publicar no GitHub Pages a política de privacidade do app Bora Pular (exigida p
 
 ## Releases (downloads)
 
-As **Releases públicas** do app ficam aqui (o repositório do código é privado, então as releases de lá não abrem para o público), como o `painel_edge-releases` do Painel Edge. A cada versão: tag `vX.Y.Z` e `gh release create vX.Y.Z bora-pular-vX.Y.Z.apk -R tazzeus/bora-pular` com as mesmas notas da release do repositório do app. A página do portfólio (`tazzeus.github.io/tazzeus/bora-pular.html`) aponta para `releases/latest`.
+As **Releases públicas** do app ficam aqui (o repositório do código é privado, então as releases de lá não abrem para o público), como o `painel_edge-releases` do Painel Edge. A cada versão: tag `vX.Y.Z` e `gh release create vX.Y.Z bora-pular.apk -R tazzeus/bora-pular` com as mesmas notas da release do repositório do app. **A release tem só um arquivo, sempre com o nome fixo `bora-pular.apk`** (pedido do usuário, 30/11/2026): a página do portfólio (`tazzeus.github.io/tazzeus/bora-pular.html`) e o perfil baixam direto de `releases/latest/download/bora-pular.apk`, link que não muda entre versões.
 
 ## Como atualizar
 
