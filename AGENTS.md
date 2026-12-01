@@ -6,6 +6,10 @@ Fonte única das regras e do contexto deste repositório, para qualquer IA.
 
 Publicar no GitHub Pages a política de privacidade do app Bora Pular (exigida pela Play Store e pelo Health Connect). O repositório do app é privado; por isso esta página fica num repositório público separado (decisão do usuário, 30/11/2026).
 
+## Releases (downloads)
+
+As **Releases públicas** do app ficam aqui (o repositório do código é privado, então as releases de lá não abrem para o público), como o `painel_edge-releases` do Painel Edge. A cada versão: tag `vX.Y.Z` e `gh release create vX.Y.Z bora-pular-vX.Y.Z.apk -R tazzeus/bora-pular` com as mesmas notas da release do repositório do app. A página do portfólio (`tazzeus.github.io/tazzeus/bora-pular.html`) aponta para `releases/latest`.
+
 ## Como atualizar
 
 O texto **não** é editado aqui. A fonte única é `app/src/main/assets/privacidade/<idioma>.md` no repositório do app; lá, `python tools/gerar-pagina-privacidade.py <pasta-deste-repositorio>` gera `index.html` (português) e `en/index.html` (inglês). Depois, commit e push no `dev` deste repositório.
